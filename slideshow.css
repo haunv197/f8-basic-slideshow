@@ -1,0 +1,20 @@
+* {
+  margin: 0;
+}
+
+.slideshow {
+  overflow: hidden;
+}
+.slideshow-track {
+  display: flex;
+  transition: 0.5s;
+}
+
+.slide-item {
+  flex-shrink: 0;
+  width: 100%;
+}
+
+.slide-item img {
+  width: 100%;
+}
